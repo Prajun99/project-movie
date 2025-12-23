@@ -1,0 +1,582 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #111;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgba(0, 0, 0, 0.95);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  transition: padding 0.3s;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-right: 30px;
+}
+
+/* Navbar Left Side */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+/* Mobile Menu Checkbox Logic */
+.nav-checkbox {
+  display: none;
+}
+
+.nav-burger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+  margin-right: 20px;
+  user-select: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #b3b3b3;
+}
+
+/* Navbar Right Side */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box {
+  background: #333;
+  border: 1px solid #333;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  width: 150px;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 7px 17px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #f40612;
+}
+
+/* HERO ANIMATION KEYFRAMES */
+@keyframes kenBurns {
+  0% { background-size: 100%; background-position: center; }
+  50% { background-size: 110%; background-position: top; }
+  100% { background-size: 100%; background-position: center; }
+}
+
+/* HERO SECTION */
+.hero {
+  height: 85vh;
+  /* Updated Background to use Animation */
+  background: linear-gradient(to top, #111 10%, transparent 90%),
+              linear-gradient(to right, #111 5%, transparent 60%),
+    url("https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg");
+  
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+  /* Apply Animation */
+  animation: kenBurns 20s infinite alternate ease-in-out;
+  
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+  margin-bottom: 20px;
+}
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.footer-nav {
+  margin-bottom: 15px;
+}
+
+.join-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #e50914;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.join-btn:hover {
+  background-color: #f40612;
+  transform: scale(1.05);
+}
+
+.contact a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+footer p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin-top: 60px;
+}
+
+.hero-text h2 {
+  font-size: 56px;
+  margin-bottom: 15px;
+  line-height: 1;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-play {
+  background: white;
+  color: black;
+  border: none;
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-play:hover {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.btn-info {
+  background: rgba(109, 109, 110, 0.7);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-info:hover {
+  background: rgba(109, 109, 110, 0.4);
+}
+
+/* CATEGORIES SECTION */
+.categories {
+  padding: 20px 40px;
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  margin-bottom: 20px;
+  /* Hide scrollbar for this section */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.categories::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-btn {
+  background: transparent;
+  border: 1px solid gray;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.cat-btn:hover {
+  border-color: white;
+  background: rgba(255,255,255,0.1);
+}
+
+/* MOVIE SCROLL RAIL (Horizontal) */
+.section-title {
+  padding: 0 40px;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #e5e5e5;
+}
+
+.movie-grid {
+  display: flex; /* Changed from Grid to Flex */
+  overflow-x: auto; /* Enable horizontal scroll */
+  gap: 15px;
+  padding: 20px 40px;
+  scroll-snap-type: x mandatory; /* Snap effect */
+  scroll-behavior: smooth;
+}
+
+/* Custom Horizontal Scrollbar */
+.movie-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.movie-grid::-webkit-scrollbar-track {
+  background: #111;
+}
+.movie-grid::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+.movie-grid::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.movie-card {
+  min-width: 200px; /* Force width so they don't shrink */
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  scroll-snap-align: start; /* Snap to left */
+  transition: transform 0.3s;
+}
+
+/* Fix for anchor tag movie cards */
+a.movie-card {
+  display: block;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  z-index: 10;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: filter 0.3s;
+}
+
+/* Play button overlay on hover */
+.movie-card::after {
+  content: '▶';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.movie-card:hover::after {
+  opacity: 1;
+}
+
+.movie-card:hover img {
+  filter: brightness(50%);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: gray;
+  font-size: 12px;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px;
+    background-color: black;
+  }
+  
+  .nav-burger {
+    display: block; /* Show burger icon */
+  }
+
+  .nav-left {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  
+  /* Hide links by default on mobile */
+  .nav-links {
+    display: none; 
+    flex-direction: column;
+    width: 100%;
+    background-color: #000;
+    padding: 20px;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    border-bottom: 1px solid #333;
+  }
+
+  /* Show links when checkbox is checked */
+  #nav-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .nav-right {
+    display: none; /* Hide search/login on mobile for space */
+  }
+
+  .hero-text h2 {
+    font-size: 32px;
+  }
+
+  .movie-grid {
+    padding: 20px;
+  }
+  
+  .movie-card {
+    min-width: 140px; /* Smaller cards on mobile */
+  }
+
+  .section-title {
+    padding: 0 20px;
+  }
+}
+
+/* MODAL SYSTEMS */
+
+/* Login Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+  z-index: 1000;
+}
+
+.modal-overlay:target {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-content {
+  background: #000;
+  padding: 50px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  text-align: left;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background: #333;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Movie Details Modal */
+.details-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 200;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.details-overlay:target {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.details-content {
+  background: #181818;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.details-flex {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+}
+
+.details-flex img {
+  width: 200px;
+  border-radius: 5px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.details-info h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.meta {
+  color: #46d369;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.description {
+  line-height: 1.6;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-add {
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border: 1px solid white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.close-details {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 35px;
+  color: white;
+  text-decoration: none;
+  z-index: 10;
+}
+
+/* Responsive Details */
+@media (max-width: 600px) {
+  .details-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+  .details-flex img {
+    width: 150px;
+  }
+}

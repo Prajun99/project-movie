@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies - MovieFlix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <h1 class="logo">MovieFlix</h1>
+      
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+      <label for="nav-toggle" class="nav-burger">☰</label>
+
+      <nav class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="tv-shows.html">TV Shows</a>
+        <a href="movies.html">Movies</a>
+        <a href="new-popular.html">New & Popular</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <div class="search-box">
+        <input type="text" placeholder="Titles, people, genres">
+        <button>🔍</button>
+      </div>
+      <a href="#login-modal" class="login-btn" style="text-decoration: none; text-align: center;">Sign In</a>
+      <a href="#signup-modal" class="signup-btn" style="text-decoration: none; text-align: center;">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Movies</h2>
+      <p>Browse and watch our collection of blockbuster movies.</p>
+      <div class="hero-buttons">
+        <button class="btn-play">▶ Play</button>
+        <button class="btn-info">More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories">
+    <button class="cat-btn">All</button>
+    <button class="cat-btn">Action</button>
+    <button class="cat-btn">Comedy</button>
+    <button class="cat-btn">Drama</button>
+    <button class="cat-btn">Horror</button>
+    <button class="cat-btn">Romance</button>
+    <button class="cat-btn">Sci-Fi</button>
+    <button class="cat-btn">Adventure</button>
+  </section>
+
+  <h3 class="section-title">Trending Movies</h3>
+  <div class="movie-grid">
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Mario">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/rjkmN1dniUHVYAtwuV3Tji7FsDO.jpg" alt="Venom">
+    </div>
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg" alt="Mission Impossible">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/pFlaoHTZeyNkG83vxsAJiGzfSsa.jpg" alt="Black Adam">
+    </div>
+  </div>
+
+  <h3 class="section-title">Top Rated Movies</h3>
+  <div class="movie-grid">
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Movie 1">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Movie 2">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Movie 3">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/rjkmN1dniUHVYAtwuV3Tji7FsDO.jpg" alt="Movie 4">
+    </div>
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg" alt="Movie 5">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/pFlaoHTZeyNkG83vxsAJiGzfSsa.jpg" alt="Movie 6">
+    </div>
+  </div>
+
+  <footer class="single column">
+  <nav class="footer-nav">
+    <a href="#join" class="join-btn">Join Now</a>
+  </nav>
+
+  <p class="contact">
+    Questions?
+    <a href="tel:9845632122">Call 984563321</a>
+  </p>
+
+  <p class="copyright">
+    © 2025 MovieFlix Nepal. All Rights Reserved.
+  </p>
+</footer>
+
+
+  <div id="login-modal" class="modal-overlay">
+    <div class="modal-content">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Sign In</h2>
+      <form>
+        <input type="email" placeholder="Email or phone number" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="login-btn">Sign In</button>
+      </form>
+      <p>New to MovieFlix? <a href="#signup-modal">Sign up now.</a></p>
+    </div>
+  </div>
+
+  <div id="signup-modal" class="modal-overlay">
+    <div class="modal-content">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Sign Up</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email address" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="signup-btn">Create Account</button>
+      </form>
+      <p>Already have an account? <a href="#login-modal">Sign in here.</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

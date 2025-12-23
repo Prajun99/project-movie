@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieFlix - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <h1 class="logo">MovieFlix</h1>
+      
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+      <label for="nav-toggle" class="nav-burger">☰</label>
+
+      <nav class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="tv-shows.html">TV Shows</a>
+        <a href="movies.html">Movies</a>
+        <a href="new-popular.html">New & Popular</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <div class="search-box">
+        <input type="text" placeholder="Titles, people, genres">
+        <button>🔍</button>
+      </div>
+      <a href="#login-modal" class="login-btn" style="text-decoration: none; text-align: center;">Sign In</a>
+      <a href="#signup-modal" class="signup-btn" style="text-decoration: none; text-align: center;">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Stranger Things</h2>
+      <p>When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.</p>
+      <div class="hero-buttons">
+        <button class="btn-play">▶ Play</button>
+        <button class="btn-info">More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories">
+    <button class="cat-btn">All</button>
+    <button class="cat-btn">Action</button>
+    <button class="cat-btn">Comedy</button>
+    <button class="cat-btn">Horror</button>
+    <button class="cat-btn">Romance</button>
+    <button class="cat-btn">Sci-Fi</button>
+    <button class="cat-btn">Documentary</button>
+    <button class="cat-btn">Kids</button>
+  </section>
+
+  <h3 class="section-title">Trending Movies</h3>
+  <div class="movie-grid">
+    <a href="#movie-mario" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Mario">
+    </a>
+    
+    <a href="#movie-spiderman" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man">
+    </a>
+
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/rjkmN1dniUHVYAtwuV3Tji7FsDO.jpg" alt="Venom">
+    </div>
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg" alt="Mission Impossible">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/pFlaoHTZeyNkG83vxsAJiGzfSsa.jpg" alt="Black Adam">
+    </div>
+
+    <a href="#movie-quietplace" class="movie-card">
+      <img src="quiet.jpg" alt="A Quiet Place">
+    </a>
+  </div>
+
+  <h3 class="section-title">Binge-Worthy TV Series</h3>
+  <div class="movie-grid">
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist">
+    </div>
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/M/MV5BYTU3ZDVhNmMtMDVlNC00MDc0LTgwNDMtYWE5MTI2ZGI4YWIwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Squid Game">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" alt="Breaking Bad">
+    </div>
+    <div class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w300/7vjaCdMw15FEbXyLQTVa04URsPm.jpg" alt="The Witcher">
+    </div>
+    <div class="movie-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzKDOhOKsrp9aPcrtjdZbFkFtltZZfB_Nsq3oSmJVlSz7DFD7dNxsUl15UkYZv0maX96pv&s=10" alt="Wednesday">
+    </div>
+    <div class="movie-card">
+      <img src="https://images.justwatch.com/poster/328867701/s718/season-2.jpg" alt="The Last of Us">
+    </div>
+  </div>
+
+  <footer class="single column">
+  <nav class="footer-nav">
+    <a href="#join" class="join-btn">Join Now</a>
+  </nav>
+
+  <p class="contact">
+    Questions?
+    <a href="tel:9845632122">Call 984563321</a>
+  </p>
+
+  <p class="copyright">
+    © 2025 MovieFlix Nepal. All Rights Reserved.
+  </p>
+</footer>
+
+  <!-- MARIO DETAILS -->
+  <div id="movie-mario" class="details-overlay">
+    <div class="details-content">
+      <a href="#" class="close-details">&times;</a>
+      <div class="details-flex">
+        <img src="https://image.tmdb.org/t/p/w300/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Mario">
+        <div class="details-info">
+          <h2>The Super Mario Bros. Movie</h2>
+          <p class="meta">2023 | 1h 32m | Adventure/Comedy</p>
+          <p class="description">
+            While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world.
+          </p>
+          <div class="detail-actions">
+            <button class="btn-play">▶ Play</button>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPIDERMAN DETAILS -->
+  <div id="movie-spiderman" class="details-overlay">
+    <div class="details-content">
+      <a href="#" class="close-details">&times;</a>
+      <div class="details-flex">
+        <img src="https://image.tmdb.org/t/p/w300/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man">
+        <div class="details-info">
+          <h2>Spider-Man: No Way Home</h2>
+          <p class="meta">2021 | 2h 28m | Action/Sci-Fi</p>
+          <p class="description">
+            With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear.
+          </p>
+          <div class="detail-actions">
+            <button class="btn-play">▶ Play</button>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIET PLACE DETAILS -->
+  <div id="movie-quietplace" class="details-overlay">
+    <div class="details-content">
+      <a href="#" class="close-details">&times;</a>
+      <div class="details-flex">
+        <img src="quiet.jpg" alt="A Quiet Place">
+        <div class="details-info">
+          <h2>A Quiet Place</h2>
+          <p class="meta">2018 | 1h 30m | Horror/Thriller</p>
+          <p class="description">
+            In a post-apocalyptic world, a family must live in silence to avoid deadly creatures that hunt by sound.
+          </p>
+          <div class="detail-actions">
+            <button class="btn-play">▶ Play</button>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN MODAL -->
+  <div id="login-modal" class="modal-overlay">
+    <div class="modal-content">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Sign In</h2>
+      <form>
+        <input type="email" placeholder="Email or phone number" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="login-btn">Sign In</button>
+      </form>
+      <p>New to MovieFlix? <a href="#signup-modal">Sign up now.</a></p>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div id="signup-modal" class="modal-overlay">
+    <div class="modal-content">
+      <a href="#" class="close-btn">&times;</a>
+      <h2>Sign Up</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email address" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="signup-btn">Create Account</button>
+      </form>
+      <p>Already have an account? <a href="#login-modal">Sign in here.</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
